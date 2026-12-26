@@ -1,0 +1,43 @@
+** Drc report for FPGA v1.0.kicad_pcb **
+** Created on 2026-12-25T16:25:32-0800 **
+
+** Found 11 DRC violations **
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(145.0500 mm, 61.2000 mm): Via [+2V5] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(153.9700 mm, 57.0600 mm): Via [+2V5] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(148.4600 mm, 60.8500 mm): Via [+2V5] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(91.5900 mm, 108.3800 mm): Via [+3V3] on F.Cu - B.Cu
+[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'.
+    Local override; warning
+    @(95.2800 mm, 44.8500 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm' does not match copy in library 'Package_BGA'.
+    Local override; warning
+    @(131.6250 mm, 90.8500 mm): Footprint U3
+[lib_footprint_mismatch]: Footprint 'SSOP-20_3.9x8.7mm_P0.635mm' does not match copy in library 'Package_SO'.
+    Local override; warning
+    @(106.5000 mm, 95.2525 mm): Footprint U6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.3500 mm, 51.5000 mm): PTH pad 0 [GND] of P1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 51.5000 mm): PTH pad 0 [GND] of P1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.3500 mm, 45.4500 mm): PTH pad 0 [GND] of P1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 45.4500 mm): PTH pad 0 [GND] of P1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
