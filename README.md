@@ -1,4 +1,9 @@
 # Vision Core
+![fpga: ecp5-85f](https://img.shields.io/badge/fpga-ECP5--85F-blue)
+![kicad 9](https://img.shields.io/badge/kicad-9-314cb0)
+![board: 6 layer](https://img.shields.io/badge/board-6%20layer-2e7d32)
+![status: in design review](https://img.shields.io/badge/status-in%20design%20review-orange)
+
 <img width="983" height="665" alt="Screenshot 2026-11-16 at 1 49 44 PM" src="https://github.com/user-attachments/assets/bc749199-9f50-4328-9377-823ae185d03a" />
 
 
