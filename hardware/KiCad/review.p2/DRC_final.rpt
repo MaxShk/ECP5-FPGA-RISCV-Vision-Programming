@@ -1,0 +1,68 @@
+** Drc report for FPGA v1.0.kicad_pcb **
+** Created on 2026-12-26T02:23:05-0800 **
+
+** Found 18 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(175.0125 mm, 91.5000 mm): Reference field of U1
+    @(174.5127 mm, 91.0725 mm): Segment of R56 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.3500 mm, 51.5000 mm): PTH pad 0 [GND] of P1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 51.5000 mm): PTH pad 0 [GND] of P1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.3500 mm, 45.4500 mm): PTH pad 0 [GND] of P1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9500 mm, 45.4500 mm): PTH pad 0 [GND] of P1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.0125 mm, 91.5000 mm): Reference field of U1
+[lib_footprint_mismatch]: Footprint 'SOT-363_SC-70-6' does not match copy in library 'Package_TO_SOT_SMD'.
+    Local override; warning
+    @(82.3000 mm, 46.0000 mm): Footprint U11
+[lib_footprint_mismatch]: Footprint 'Fuse_1206_3216Metric' does not match copy in library 'Fuse'.
+    Local override; warning
+    @(86.7000 mm, 45.9000 mm): Footprint F1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'CAMERA-OV7670'.
+    Local override; warning
+    @(109.9500 mm, 121.5900 mm): Footprint U10
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Footprints'.
+    Local override; warning
+    @(143.6500 mm, 46.9000 mm): Footprint P1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'logos'.
+    Local override; warning
+    @(167.2872 mm, 116.7979 mm): Footprint G***
+[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'.
+    Local override; warning
+    @(95.2800 mm, 44.8500 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'SJ-43516-SMT-TR'.
+    Local override; warning
+    @(114.6750 mm, 42.9750 mm): Footprint J3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'logos'.
+    Local override; warning
+    @(155.2000 mm, 105.7000 mm): Footprint G***
+[lib_footprint_mismatch]: Footprint 'Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm' does not match copy in library 'Package_BGA'.
+    Local override; warning
+    @(131.6250 mm, 90.8500 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ul_IS25LP128-JBLE'.
+    Local override; warning
+    @(93.0051 mm, 61.6450 mm): Footprint U5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'logos'.
+    Local override; warning
+    @(188.5000 mm, 45.0500 mm): Footprint G***
+[lib_footprint_mismatch]: Footprint 'SSOP-20_3.9x8.7mm_P0.635mm' does not match copy in library 'Package_SO'.
+    Local override; warning
+    @(106.5000 mm, 95.2525 mm): Footprint U6
+
+** Found 0 unconnected pads **
+
+** Found 1 Footprint errors **
+[footprint_symbol_mismatch]: Package_BGA:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm doesn't match footprint given by symbol (Footprints:BGA-381_pitch0.8mm_dia0.4mm).
+    Local override; warning
+    @(131.6250 mm, 90.8500 mm): Footprint U3
+
+** End of Report **

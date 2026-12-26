@@ -1,0 +1,144 @@
+ERC report (2026-12-26T02:23:06-0800, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'TLV62569DBV' doesn't match copy in library 'Regulator_Switching'
+    ; warning
+    @(95.25 mm, 35.56 mm): Symbol U1 [TLV62569DBV]
+[lib_symbol_mismatch]: Symbol 'TLV62569DBV' doesn't match copy in library 'Regulator_Switching'
+    ; warning
+    @(95.25 mm, 64.77 mm): Symbol U2 [TLV62569DBV]
+[lib_symbol_mismatch]: Symbol 'TLV62569DBV' doesn't match copy in library 'Regulator_Switching'
+    ; warning
+    @(93.98 mm, 92.71 mm): Symbol U4 [TLV62569DBV]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(137.16 mm, 138.43 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(137.16 mm, 138.43 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(255.27 mm, 80.01 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(255.27 mm, 80.01 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_mismatch]: Symbol 'MT48LC16M16A2TG' doesn't match copy in library 'Memory_RAM'
+    ; warning
+    @(86.36 mm, 76.20 mm): Symbol U7 [MT48LC16M16A2TG]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(222.25 mm, 62.23 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(222.25 mm, 62.23 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(226.06 mm, 125.73 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(226.06 mm, 125.73 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_mismatch]: Symbol 'Conn_02x20_Odd_Even' doesn't match copy in library 'Connector_Generic'
+    ; warning
+    @(76.20 mm, 69.85 mm): Symbol J5 [Conn_02x20_Odd_Even]
+[lib_symbol_mismatch]: Symbol 'Conn_02x20_Odd_Even' doesn't match copy in library 'Connector_Generic'
+    ; warning
+    @(77.47 mm, 142.24 mm): Symbol J6 [Conn_02x20_Odd_Even]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(213.36 mm, 64.77 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(213.36 mm, 64.77 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(213.36 mm, 124.46 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(213.36 mm, 124.46 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(83.82 mm, 101.60 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(83.82 mm, 101.60 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'ul_IS25LP128-JBLE'.
+    ; warning
+    @(190.50 mm, 54.61 mm): Symbol U5 [IS25LP128-JBLE]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'IS25LP128-JBLE'
+    ; warning
+    @(190.50 mm, 54.61 mm): Symbol U5 [IS25LP128-JBLE]
+[lib_symbol_mismatch]: Symbol 'MAX11125xTI' doesn't match copy in library 'Analog_ADC'
+    ; warning
+    @(81.28 mm, 113.03 mm): Symbol U8 [MAX11125xTI]
+[footprint_link_issues]: The current configuration does not include the footprint library 'SJ-43516-SMT-TR'.
+    ; warning
+    @(172.72 mm, 138.43 mm): Symbol J3 [SJ-43516-SMT-TR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'SJ-43516-SMT-TR'
+    ; warning
+    @(172.72 mm, 138.43 mm): Symbol J3 [SJ-43516-SMT-TR]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'micro_sd_card_cd'
+    ; warning
+    @(95.25 mm, 93.98 mm): Symbol J7 [Micro_SD_Card_CD]
+[footprint_link_issues]: The current configuration does not include the footprint library 'CAMERA-OV7670'.
+    ; warning
+    @(215.90 mm, 95.25 mm): Symbol U10 [CAMERA-OV7670]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'CAMERA-OV7670'
+    ; warning
+    @(215.90 mm, 95.25 mm): Symbol U10 [CAMERA-OV7670]
+[lib_symbol_mismatch]: Symbol 'FT231XS' doesn't match copy in library 'Interface_USB'
+    ; warning
+    @(73.66 mm, 149.86 mm): Symbol U6 [FT231XS]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(208.28 mm, 73.66 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(208.28 mm, 73.66 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(210.82 mm, 120.65 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(210.82 mm, 120.65 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(110.49 mm, 74.93 mm): Symbol P1 [HDMI-D]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'hdmi-d'
+    ; warning
+    @(110.49 mm, 74.93 mm): Symbol P1 [HDMI-D]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Footprints'.
+    ; warning
+    @(223.52 mm, 74.93 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'lfe5bg381'
+    ; warning
+    @(223.52 mm, 74.93 mm): Symbol U3 [LFE5U-85F-6BG381C]
+[lib_symbol_mismatch]: Symbol 'LM66100DCK' doesn't match copy in library 'Power_Management'
+    ; warning
+    @(232.41 mm, 62.23 mm): Symbol U11 [LM66100DCK]
+[lib_symbol_mismatch]: Symbol 'USBLC6-2SC6' doesn't match copy in library 'Power_Protection'
+    ; warning
+    @(218.44 mm, 130.81 mm): Symbol U12 [USBLC6-2SC6]
+
+***** Sheet /Power/
+
+***** Sheet /Flash/
+
+***** Sheet /USB/
+
+***** Sheet /SDRAM/
+
+***** Sheet /Analog/
+
+***** Sheet /GPDI/
+[multiple_net_names]: Both +2V5 and VREF1 are attached to the same items; +2V5 will be used in the netlist
+    ; warning
+    @(60.96 mm, 132.08 mm): Symbol #PWR085 Pin 1 [Power input, Line]
+    @(67.31 mm, 134.62 mm): Label 'VREF1'
+
+***** Sheet /GPIO/
+
+***** Sheet /Camera/
+
+***** Sheet /Status + USB protection/
+
+ ** ERC messages: 40  Errors 0  Warnings 40
