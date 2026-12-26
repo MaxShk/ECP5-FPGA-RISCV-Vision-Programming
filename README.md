@@ -1,4 +1,4 @@
-# Vision Core
+# Vision Core v1.0
 ![fpga: ecp5-85f](https://img.shields.io/badge/fpga-ECP5--85F-blue)
 ![kicad 9](https://img.shields.io/badge/kicad-9-314cb0)
 ![board: 6 layer](https://img.shields.io/badge/board-6%20layer-2e7d32)
