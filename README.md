@@ -106,7 +106,7 @@ More advanced features come after the FPGA-side UART logic is complete. The UART
 ## Roadmap
 
 - [x] Schematic captured
-- [ ] PCB layout finished and design review done
+- [X] PCB layout finished and design review done
 - [ ] Boards ordered
 - [x] UART responder working in simulation and on a development board
 - [x] SDRAM controller passing simulation 
@@ -118,7 +118,7 @@ More advanced features come after the FPGA-side UART logic is complete. The UART
 
 - Cris: hardware (schematic, PCB layout, bring-up)
 - Jason: gateware (UART responder, SDRAM controller)
-- Max: host software (command-line tool)
+- Max: host software (command-line tool, UART responder)
 
 ## License
 
